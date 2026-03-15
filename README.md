@@ -1,2 +1,2 @@
 # ProjetoJava
-Projeto Simples de Java, Professora Samara!
+Projeto Simples de uma lista To-do em Java!
